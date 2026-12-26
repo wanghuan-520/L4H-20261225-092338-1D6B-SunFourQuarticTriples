@@ -1,0 +1,14 @@
+'Quartic.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict Family OK
+checked Family OK
+strict Seeds1 OK
+checked Seeds1 OK
+strict Seeds2 OK
+checked Seeds2 OK
+strict Seeds3 OK
+checked Seeds3 OK
+strict Seeds4 OK
+checked Seeds4 OK
+'Quartic.singleton_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict SeedFamilies OK
+checked SeedFamilies OK
